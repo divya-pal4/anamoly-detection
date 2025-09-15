@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+torch==2.2.0          # (CPU version, change if you want GPU)
+torchvision==0.17.0   # (must match torch version)
+Pillow
+numpy==1.26.4
+scikit-learn
+python-multipart
